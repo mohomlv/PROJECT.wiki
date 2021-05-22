@@ -10,6 +10,6 @@ Consultant: the better our project is the better for the reputation of Consultan
 Competitors: the other restaurant related platforms that wants our failure
 Citizens : individuals who directly or indirectly having interactions with our restaurant
 Nature lovers: nature lovers would not like our restaurant's success
-Suppliers: our restaurant's success affects our suppliers' demands and/or revenue
+Suppliers: our restaurant's success affects the demand four suppliers' products
 
 
