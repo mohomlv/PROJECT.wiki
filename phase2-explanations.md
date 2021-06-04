@@ -1,0 +1,1 @@
+The whole assumptions and the explanations in this phase has been declared specifically in the separate docx files in the repository.  
